@@ -1,0 +1,11 @@
+.DS_Store
+._*
+.env
+.venv/
+node_modules/
+dist/
+coverage/
+__pycache__/
+*.pyc
+backend/data/
+docs/

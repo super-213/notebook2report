@@ -1,0 +1,13 @@
+{
+  "name": "notebook2report",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "api": "python -m backend.app",
+    "serve": "python -m http.server 5173",
+    "test": "node tests/notebook.test.js",
+    "test:backend": "python -m pytest -q tests/test_backend.py",
+    "test:all": "npm test && npm run test:backend"
+  }
+}
